@@ -2,8 +2,9 @@ numpy
 pandas
 scipy
 scikit-learn
+matplotlib
+seaborn
 torch
 torch_geometric
-matplotlib
 networkx
 jupyter
